@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Giới thiệu bản thân</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Menu -->
+  <nav>
+    <a href="#gioi-thieu">Giới thiệu bản thân</a> |
+    <a href="#lien-he">Gửi thông tin và liên hệ</a>
+  </nav>
+
+  <!-- Phần giới thiệu -->
+  <div id="gioi-thieu">
+    <h1 style="color:#CAEDFF;">Giới thiệu bản thân</h1>
+    <img src="anhavt.jpg" alt="Ảnh đại diện" width="150" height="150" 
+         style="display:block;margin:auto;">
+
+    <h2 style="color:#D8B4F8;">Thông tin cơ bản</h2>
+    <ul>
+      <li>Họ và tên: Ngụy Công Vũ Trung</li>
+      <li>Năm sinh: 2004</li>
+      <li>Chuyên ngành: Công nghệ thông tin Việt-Nhật</li>
+    </ul>
+
+    <h2 style="color:#D8B4F8;">Sở thích</h2>
+    <h3 style="color:#FFC7EA;">Món ăn</h3>
+    <ul>
+      <li>Phở</li>
+      <li>Bánh mì</li>
+      <li>Lẩu</li>
+    </ul>
+
+    <h3 style="color:#FFC7EA;">Giải trí</h3>
+    <h4>Trò chơi</h4>
+    <ol>
+      <li>Đấu trường chân lý</li>
+      <li>Valorant</li>
+    </ol>
+    <h4>Bài hát yêu thích</h4>
+    <ul>
+      <li>Nơi này có anh</li>
+      <li>Ánh nắng của anh</li>
+    </ul>
+
+    <h2 style="color:#D8B4F8;">Mục tiêu của bản thân</h2>
+    <table>
+      <tr>
+        <th>Mục tiêu</th>
+        <th>Thời hạn</th>
+        <th>Hoàn thành</th>
+      </tr>
+      <tr>
+        <td>Trung bình điểm môn web đạt 8.0</td>
+        <td>11/04/2025</td>
+        <td><input type="checkbox"></td>
+      </tr>
+      <tr>
+        <td>Đạt chứng chỉ ngoại ngữ đủ chuẩn tốt nghiệp</td>
+        <td>12/12/2025</td>
+        <td><input type="checkbox"></td>
+      </tr>
+      <tr>
+        <td>Có được công ty với vị trí backend developer</td>
+        <td>11/11/2025</td>
+        <td><input type="checkbox"></td>
+      </tr>
+    </table>
+  </div>
+
+  <!-- Phần liên hệ -->
+  <div id="lien-he">
+    <h1 style="color:#CAEDFF;">Gửi thông tin và giao lưu cùng tôi</h1>
+    <form>
+      <label for="ten">Họ và tên:</label><br>
+      <input type="text" id="ten" name="ten"><br><br>
+
+      <label for="email">Email:</label><br>
+      <input type="email" id="email" name="email"><br><br>
+
+      <label for="loinhan">Tin nhắn:</label><br>
+      <textarea id="loinhan" name="loinhan" rows="4" cols="40"></textarea><br><br>
+
+      Giới tính: 
+      <input type="radio" id="nam" name="gioitinh" value="Nam">
+      <label for="nam">Nam</label>
+      <input type="radio" id="nu" name="gioitinh" value="Nữ">
+      <label for="nu">Nữ</label><br><br>
+
+      Sở thích: 
+      <input type="checkbox" id="nghenhac" name="sothich" value="Nghe nhạc">
+      <label for="nghenhac">Nghe nhạc</label>
+      <input type="checkbox" id="boiloi" name="sothich" value="Bơi lội">
+      <label for="boiloi">Bơi lội</label>
+      <input type="checkbox" id="bien" name="sothich" value="Biển">
+      <label for="bien">Biển</label><br><br>
+
+      <label for="nganh">Ngành:</label>
+      <select id="nganh" name="nganh">
+        <option value="cntt">Khoa học Máy tính</option>
+        <option value="ktpm">Kỹ thuật phần mềm</option>
+        <option value="attt">Công nghệ thông tin Việt - Nhật</option>
+      </select><br><br>
+
+      <button type="submit">Gửi</button>
+    </form>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>@2024 22521562 Ngụy Công Vũ Trung</p>
+  </footer>
+</body>
+</html>

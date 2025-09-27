@@ -1,0 +1,39 @@
+h1, h2, h3, h4 {
+  font-size: 24px;
+  -webkit-text-stroke: 1px black; 
+}
+
+#gioi-thieu {
+  background-color: #F3FDE8;
+  padding: 20px;
+  margin: 16px 0;
+  border-radius: 8px;
+}
+
+#lien-he {
+  background: url('background.jpg') repeat;
+  text-align: center;
+  padding: 20px;
+  margin: 16px 0;
+  border-radius: 8px;
+}
+
+table, th, td {
+  border: 1px solid black;
+  border-collapse: collapse;
+  padding: 8px;
+  text-align: left;
+}
+
+nav, footer {
+  background-color: #d4f2f4;
+  color: #0b0848;
+  text-align: center;
+  padding: 10px;
+}
+
+nav a {
+  color: #0b0848;
+  text-decoration: none;
+  margin: 0 10px;
+}
